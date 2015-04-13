@@ -1,0 +1,44 @@
+## /users/register/
+Posting here with create a new user with your information. It will NOT log you in as that user (see /users/login).
+* POST Data
+    * email -- must be unique
+    * first_name
+    * last_name
+    * password
+* Received Data
+    * accepted -- True or False
+    * error -- Explanation of why Accepted would be False
+
+## /users/login/
+A post request here will log the user in. Being logged is a requirement for receiving any other data. Login is remembered by a cookie put on the local machine.
+* POST Data
+    * username -- the email used to register
+    * password
+* Received Data
+    * accepted -- True or False
+    * error -- Explanation of why Accepted would be False
+
+## /users/search
+Will search through all users and return one's who has a match in their first name, lastname, or email for each of the search queries separated by spaces in the 'search' POST data.
+* POST Data
+    * search -- space separated search query
+* Received Data
+    * accepted -- True or False
+    * error -- Explanation of why Accepted would be False
+    * results -- array
+        * username
+        * first_name
+        * last_name
+        * id
+
+## /users/batch
+Will return up to 10 random (not really random) users
+* POST Data -- None
+* Received Data
+    * accepted -- True or False
+    * error -- Explanation of why Accepted would be False
+    * results -- array
+        * username
+        * first_name
+        * last_name
+        * id
