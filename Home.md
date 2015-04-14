@@ -3,6 +3,7 @@ Welcome to the backend-333 wiki!
 ### TODO
 #### Events
 * Document /events/get/
+* Have events.to_dict actually return a json-able dict!!
 * Create /events/getid or allow to search id in /events/get
 * Limit the amount of events received
 * (Opt) Limit the number of people received in events search
@@ -15,6 +16,8 @@ Welcome to the backend-333 wiki!
 
 ### Groups
 * Create /groups/respondinvite
+* Create /groups/get
+    * Have this use the full events.to_dict()
 
 ### Users
 * Create /user/notifications
