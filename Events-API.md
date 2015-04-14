@@ -19,6 +19,7 @@ Creates a new event that is owned by the logged in user.
     * public
     * location
     * date -- time in YYYYMMDDhhmm format
+    * description -- max 300 characters
     * age
     * price
     * category -- ??
