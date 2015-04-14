@@ -7,7 +7,7 @@ Creates a new event that is owned by the logged in user.
     * price -- Number (Default = 0)
     * location_name -- String
     * invite_list -- Comma separated list of usernames
-    * time -- time in YYYYMMDDhhmm format
+    * time -- time in YYYYMMddhhmm format
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
