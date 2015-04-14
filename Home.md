@@ -10,3 +10,4 @@ Welcome to the backend-333 wiki!
 * Have events creation include description
 * Create /user/notifications
 * Look at google/apple maps for event locations/event searching
+* Check for event/group end date and update db using cronjob to ensure that events correctly marked as active
