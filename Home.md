@@ -11,10 +11,13 @@ Welcome to the backend-333 wiki!
 * Create /events/respondinvite
 * Make visible the groups that are attending event (/events/get/)
 * (Opt) Create /events/getattending
+
 ### Groups
 * Create /groups/respondinvite
+
 ### Users
 * Create /user/notifications
+
 ### Extra
 * Look at google/apple maps for event locations/event searching
 * Check for event/group end date and update db using cronjob to ensure that events correctly marked as active
