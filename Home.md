@@ -7,8 +7,6 @@ Welcome to the backend-333 wiki!
 * Create /events/getid or allow to search id in /events/get
 * Limit the amount of events received
 * [Opt] Limit the number of people received in events search
-* Have events search respect private
-* Have events creation have public as default
 * Create /events/respondinvite
 * Make visible the groups that are attending event (/events/get/)
     * This one is actually really hard. Should we make it only show the groups that the user is attending that is attending the event? Should we show all groups? Should we show all attending people? Do people need to attend the EVENT to be attending or just a group that is attending the event?
@@ -29,3 +27,5 @@ Welcome to the backend-333 wiki!
 
 ### DONE
 * Have events creation include description -- David
+* Have events search respect private
+* Have events creation have public as default
