@@ -3,7 +3,7 @@ This will create a new group. Groups must be created with an event.
 * POST Data
     * event_ids -- Comma separated list of ids
     * invite_list -- Comma separated list of user emails
-    * group_name -- The string for the group's title
+    * title -- The string for the group's title
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
