@@ -2,7 +2,7 @@ Welcome to the backend-333 wiki!
 
 ### TODO
 
-GET ON PIVOTALTRACKER
+GET ON PIVOTAL TRACKER
 
 #### Events
 * Document /events/get/
