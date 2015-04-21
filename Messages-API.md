@@ -18,3 +18,4 @@ This will get up to 10 messages at a time from a group channel. User must be in 
     * messages -- array
         * message
         * id
+        * owner
