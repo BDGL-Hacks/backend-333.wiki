@@ -11,6 +11,7 @@ Creates a new event that is owned by the logged in user.
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
+    * id -- The id of the event if it has been created
 
 ## /events/search/
 
