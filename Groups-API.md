@@ -27,3 +27,23 @@ Gets all of the information from a group's id. Requires that the logged in user 
         * username
         * id
 
+## groups/picture/upload/
+
+Associate a picture with a group.
+
+* POST Data (should be of type multipart/form-data)
+    * group -- the unique id that corresponds to the desired group
+    * picture -- the picture you want to upload
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
+
+## groups/picture/delete/
+
+Delete the picture associated with a group.
+
+* POST Data
+    * group -- the unique id that corresponds to the desired event
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
