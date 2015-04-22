@@ -64,7 +64,7 @@ Associate a picture with an event.
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
 
-## events/picture/delete
+## events/picture/delete/
 
 Delete the picture associated with an event.
 
