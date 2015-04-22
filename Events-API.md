@@ -52,3 +52,14 @@ Creates a new event that is owned by the logged in user.
             * last_name
             * user_name
             * id
+
+## events/picture/upload/
+
+Associate a picture with an event.
+
+* POST Data (should be of type multipart/form-data)
+    * event -- the unique id that corresponds to the desired event
+    * picture -- the picture you want to upload
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
