@@ -42,3 +42,23 @@ Will return up to 10 random (not really random) users
         * first_name
         * last_name
         * id
+
+## users/picture/upload/
+
+Associate a picture with a user.
+
+* POST Data (should be of type multipart/form-data)
+    * picture -- the picture you want to upload
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
+
+## users/picture/delete/
+
+Delete the picture associated with a user.
+
+* POST Data
+    * None
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
