@@ -63,3 +63,13 @@ Associate a picture with an event.
 * Received Data
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
+
+## events/picture/delete
+
+Delete the picture associated with an event.
+
+* POST Data
+    * event -- the unique id that corresponds to the desired event
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
