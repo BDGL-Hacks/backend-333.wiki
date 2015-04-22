@@ -17,7 +17,7 @@ Creates a new event that is owned by the logged in user.
 
 * POST Data
     * title
-    * public
+    * public -- 0 for private; non-zero for public
     * location
     * date -- time in YYYYMMDDhhmm format
     * description -- max 300 characters
@@ -53,7 +53,63 @@ Creates a new event that is owned by the logged in user.
             * user_name
             * id
 
-## events/picture/upload/
+## /events/get/
+
+This function is meant to provide an easy way to query events that are
+frequently needed by a given user. That is, events created by the user,
+events the user is attending, and events the user has been invited to.
+
+Takes a POST request that contains the parameter 'type'. 'type' should be
+the type of events that are being queried. 'type' may be one of three
+values: 'invited' (returns events created by the given user), 'attending'
+(returns events the given user is attending), or 'created' (returned events
+created by the given user). Note that the parameter may include multiple
+values for type. For example, "type=attending&type=created" is a valid
+request.
+
+Returns a JSON in the form [{"accepted": true, "invited": [<JSON with
+events user is invited to>], "attending": [<JSON with events the user is
+attending>], "created": [<JSON with events the user created>]}]. Note that
+only the requested fields will be included in the JSON (e.g. if the request
+does not ask for events the user created, the events the user created will
+not be returned).
+
+## /events/getid/
+
+Lets client search for events by id. Returns the requested event if it
+exists.
+
+* POST Data
+    * event -- the unique id that corresponds to the desired event
+* Received Data
+    * accepted -- True/False
+    * error -- (if accepted false) Descriptive error message
+    * event -- (if the requested event exists) 
+        * id
+        * description
+        * price
+        * location
+        * title
+        * time
+        * date_created
+        * public
+        * admin
+            * first_name
+            * last_name
+            * user_name
+            * id
+        * invite_list
+            * first_name
+            * last_name
+            * user_name
+            * id
+        * attending_list
+            * first_name
+            * last_name
+            * user_name
+            * id
+
+## /events/picture/upload/
 
 Associate a picture with an event.
 
@@ -64,7 +120,7 @@ Associate a picture with an event.
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
 
-## events/picture/delete/
+## /events/picture/delete/
 
 Delete the picture associated with an event.
 
