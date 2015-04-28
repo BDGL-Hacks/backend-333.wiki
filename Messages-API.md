@@ -15,6 +15,7 @@ This will get up to 10 messages at a time from a group channel. User must be in 
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
+    * userID -- The id of the user that made the request
     * messages -- array
         * message
         * id
