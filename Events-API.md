@@ -84,6 +84,9 @@ exists.
 * Received Data
     * accepted -- True/False
     * error -- (if accepted false) Descriptive error message
+    * groups -- (The groups associated with the event)
+        * id
+        * title
     * event -- (if the requested event exists) 
         * id
         * description
