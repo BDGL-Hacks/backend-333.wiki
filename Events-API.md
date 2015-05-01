@@ -1,4 +1,4 @@
-## /events/create/
+## /api/events/create/
 Creates a new event that is owned by the logged in user.
 * POST Data
     * title
@@ -13,7 +13,7 @@ Creates a new event that is owned by the logged in user.
     * error -- Explanation of why Accepted would be False
     * id -- The id of the event if it has been created
 
-## /events/search/
+## /api/events/search/
 
 * POST Data
     * title
@@ -53,7 +53,7 @@ Creates a new event that is owned by the logged in user.
             * user_name
             * id
 
-## /events/get/
+## /api/events/get/
 
 This function is meant to provide an easy way to query events that are
 frequently needed by a given user. That is, events created by the user,
@@ -83,7 +83,7 @@ not be returned).
     * attending -- (if type is set to "attending") list of events the user is attending
     * created -- (if type is set to "created") list of event the user created
 
-## /events/getid/
+## /api/events/getid/
 
 Lets client search for events by id. Returns the requested event if it
 exists.
@@ -121,7 +121,7 @@ exists.
             * user_name
             * id
 
-## /events/getattending/
+## /api/events/getattending/
 
 Given an event, return the users that are attending.
 
@@ -132,7 +132,7 @@ Given an event, return the users that are attending.
     * error -- (accepted is false) a descriptive error message
     * attending_list -- a list of users going to the event
 
-## /events/picture/upload/
+## /api/events/picture/upload/
 
 Associate a picture with an event.
 
@@ -143,7 +143,7 @@ Associate a picture with an event.
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
 
-## /events/picture/delete/
+## /api/events/picture/delete/
 
 Delete the picture associated with an event.
 
