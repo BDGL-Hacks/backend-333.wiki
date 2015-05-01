@@ -75,8 +75,13 @@ does not ask for events the user created, the events the user created will
 not be returned).
 
 * POST Data
-    * type -- Sets the type of events that will be returned. May be "attending
-
+    * type -- Sets the type of events that will be returned. May be set multiple times in the same request (see above)
+* Received Data
+    * accepted -- True/False
+    * error -- (accepted is false) Descriptive error message
+    * invited -- (if type is set to "invited") list of events the user is invited to
+    * attending -- (if type is set to "attending") list of events the user is attending
+    * created -- (if type is set to "created") list of event the user created
 
 ## /events/getid/
 
