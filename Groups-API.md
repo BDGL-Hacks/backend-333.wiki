@@ -1,4 +1,4 @@
-## /groups/create/
+## /api/groups/create/
 This will create a new group. Groups must be created with an event.
 * POST Data
     * event_ids -- Comma separated list of ids
@@ -8,7 +8,7 @@ This will create a new group. Groups must be created with an event.
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /groups/getid/
+## /api/groups/getid/
 Gets all of the information from a group's id. Requires that the logged in user is attending the group.
 * POST Data
     * id
@@ -27,7 +27,7 @@ Gets all of the information from a group's id. Requires that the logged in user 
         * username
         * id
 
-## groups/picture/upload/
+## /api/groups/picture/upload/
 
 Associate a picture with a group.
 
@@ -38,7 +38,7 @@ Associate a picture with a group.
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
 
-## groups/picture/delete/
+## /api/groups/picture/delete/
 
 Delete the picture associated with a group.
 
