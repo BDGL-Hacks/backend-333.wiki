@@ -1,5 +1,5 @@
-## /users/register/
-Posting here with create a new user with your information. It will NOT log you in as that user (see /users/login).
+## /api/users/register/
+Posting here with create a new user with your information. It will NOT log you in as that user (see /api/users/login).
 * POST Data
     * email -- must be unique
     * first_name
@@ -9,7 +9,7 @@ Posting here with create a new user with your information. It will NOT log you i
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /users/login/
+## /api/users/login/
 A post request here will log the user in. Being logged is a requirement for receiving any other data. Login is remembered by a cookie put on the local machine.
 * POST Data
     * username -- the email used to register
@@ -18,7 +18,7 @@ A post request here will log the user in. Being logged is a requirement for rece
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /users/search
+## /api/users/search
 Will search through all users and return one's who has a match in their first name, lastname, or email for each of the search queries separated by spaces in the 'search' POST data.
 * POST Data
     * search -- space separated search query
@@ -31,7 +31,7 @@ Will search through all users and return one's who has a match in their first na
         * last_name
         * id
 
-## /users/batch
+## /api/users/batch
 Will return up to 10 random (not really random) users
 * POST Data -- None
 * Received Data
@@ -43,7 +43,7 @@ Will return up to 10 random (not really random) users
         * last_name
         * id
 
-## users/picture/upload/
+## /api/users/picture/upload/
 
 Associate a picture with a user.
 
@@ -53,7 +53,7 @@ Associate a picture with a user.
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
 
-## users/picture/delete/
+## /api/users/picture/delete/
 
 Delete the picture associated with a user.
 
