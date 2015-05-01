@@ -74,6 +74,10 @@ only the requested fields will be included in the JSON (e.g. if the request
 does not ask for events the user created, the events the user created will
 not be returned).
 
+* POST Data
+    * type -- Sets the type of events that will be returned. May be "attending
+
+
 ## /events/getid/
 
 Lets client search for events by id. Returns the requested event if it
@@ -111,6 +115,17 @@ exists.
             * last_name
             * user_name
             * id
+
+## /events/getattending/
+
+Given an event, return the users that are attending.
+
+* POST Data
+    * event -- the unique id that corresponds to the desired event
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
+    * attending_list -- a list of users going to the event
 
 ## /events/picture/upload/
 
