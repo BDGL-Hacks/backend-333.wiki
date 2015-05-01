@@ -1,4 +1,4 @@
-## /groups/messages/post
+## /api/groups/messages/post
 This will post a message in a group's channel. User must be in group to post.
 * POST Data
     * goupid
@@ -7,7 +7,7 @@ This will post a message in a group's channel. User must be in group to post.
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /groups/messages/get
+## /api/groups/messages/get
 This will get up to 10 messages at a time from a group channel. User must be in group to receive messages.
 * POST Data
     * groupid
