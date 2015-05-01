@@ -8,6 +8,12 @@ This will create a new group. Groups must be created with an event.
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
+## /api/groups/addevent
+This will add events to the group  
+* POST data
+    * group -- the id of the group to be added to
+    * eventIDs -- a comma separated list of events that should be added
+
 ## /api/groups/getid/
 Gets all of the information from a group's id. Requires that the logged in user is attending the group.
 * POST Data
