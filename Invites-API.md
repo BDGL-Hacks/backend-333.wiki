@@ -1,4 +1,4 @@
-## /invites/respond
+## /api/invites/respond
 Allows a user to respond to an invite
 * POST data
     * obj_type -- either "event" or "group"
@@ -8,7 +8,7 @@ Allows a user to respond to an invite
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /groups/invite
+## /api/groups/invite
 Allows a user to invite other users to a group. The inviting user must be attending the group in question
 * POST data
     * group -- the id of the group in question
@@ -17,7 +17,7 @@ Allows a user to invite other users to a group. The inviting user must be attend
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /events/invite
+## /api/events/invite
 Allows a user to invite other users to an event. If the event is public then the user in question must be attending the event. If the event is private then only the admin can invite users
 * POST data
     * event -- the id of the event in question
