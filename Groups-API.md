@@ -14,6 +14,13 @@ This will add events to the group
     * group -- the id of the group to be added to
     * eventIDs -- a comma separated list of events that should be added
 
+## /api/groups/currentevent/
+This will change the current event for the group.
+
+TODO: This should also send out push notifications to everyone in that group and set the statuses.
+* POST data
+    * group -- the id of the group
+    * event -- the id of the event that you would like to be current
 ## /api/groups/getid/
 Gets all of the information from a group's id. Requires that the logged in user is attending the group.
 * POST Data
