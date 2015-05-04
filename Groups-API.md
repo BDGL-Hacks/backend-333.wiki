@@ -15,7 +15,7 @@ This will add events to the group
     * eventIDs -- a comma separated list of events that should be added
 
 ## /api/groups/currentevent/
-This will change the current event for the group.
+This will change the current event for the group, and can only be done by the group's admin.
 
 TODO: This should also send out push notifications to everyone in that group and set the statuses.
 * POST data
