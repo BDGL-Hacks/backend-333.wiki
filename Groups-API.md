@@ -8,7 +8,7 @@ This will create a new group. Groups must be created with an event.
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
 
-## /api/groups/addevent
+## /api/groups/addevent/
 This will add events to the group  
 * POST data
     * group -- the id of the group to be added to
@@ -37,17 +37,18 @@ Gets all of the information from a group's id. Requires that the logged in user 
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
-    * title
-    * events -- array
-        * time
-        * location_name
-        * id
+    * group
         * title
-    * members -- array
-        * first_name
-        * last_name
-        * username
-        * id
+        * events -- array
+            * time
+            * location_name
+            * id
+            * title
+        * members -- array
+            * first_name
+            * last_name
+            * username
+            * id
 
 ## /api/groups/picture/upload/
 
