@@ -21,6 +21,7 @@ TODO: This should also send out push notifications to everyone in that group and
 * POST data
     * group -- the id of the group
     * event -- the id of the event that you would like to be current
+
 ## /api/groups/status/
 This will change the status for your user for a specific group
 TODO: This should also send out push notifications people in the group.
