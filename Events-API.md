@@ -6,7 +6,7 @@ Creates a new event that is owned by the logged in user.
     * age_restrictions -- Number from 0 to 100 (Default = 0)
     * price -- Number (Default = 0)
     * location_name -- String
-    * invite_list -- Comma separated list of usernames
+    * invite_list -- Comma separated list of user ids
     * time -- time in YYYYMMddhhmm format
 * Received Data
     * accepted -- True or False
