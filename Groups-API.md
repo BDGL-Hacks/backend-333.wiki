@@ -23,12 +23,13 @@ TODO: This should also send out push notifications to everyone in that group and
     * event -- the id of the event that you would like to be current
 
 ## /api/groups/status/
-This will change the status for your user for a specific group
-TODO: This should also send out push notifications people in the group.
+This will change the status for your user for a specific group. Note that a user's "status" corresponds to his/her current location. So this function takes the event that the user is going to and updates the user's other information (i.e. indicator) accordingly.
 * POST data
     * group -- the id of the group
-    * indicator -- the indicator status (int) (0=green, 1=yellow, 2=red)
-    * status -- the string of your status
+    * event -- the id of the event the user is now going to.
+* Received data
+    * accepted -- true/false
+    * error -- (if accepted is false) descriptive error message.
 
 ## /api/groups/getid/
 Gets all of the information from a group's id. Requires that the logged in user is attending the group.
