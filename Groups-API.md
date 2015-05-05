@@ -51,6 +51,17 @@ Gets all of the information from a group's id. Requires that the logged in user 
             * username
             * id
 
+## /api/groups/ping/
+
+Send ping to a user. Once the ping is sent, the user is send a push notification and the user's indicator is set to RED until the user has a positive response.
+
+* POST Data
+    * user -- the id of the user that the ping should go to
+    * group -- the event that the user is a part of
+* Received Data
+    * accepted -- True/False
+    * error -- (if accepted is false) a descriptive error message
+
 ## /api/groups/picture/upload/
 
 Associate a picture with a group.
