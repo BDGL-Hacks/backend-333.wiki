@@ -15,13 +15,13 @@ This will add events to the group
     * eventIDs -- a comma separated list of events that should be added
 
 ## /api/groups/currentevent/
-This will change the current event for the group, and can only be done by the group's admin.
+This will change the current event for either an individual or the group. The group's event can only be changed by the group's admin.
 
 TODO: This should also send out push notifications to everyone in that group and set the statuses.
 * POST data
     * group -- the id of the group
     * event -- the id of the event that you would like to be current
-
+    * personal -- True if only changing the personal current event, false or left out if otherwise
 ## /api/groups/status/
 This will change the status for your user for a specific group. Note that a user's "status" corresponds to his/her current location. So this function takes the event that the user is going to and updates the user's other information (i.e. indicator) accordingly.
 * POST data
