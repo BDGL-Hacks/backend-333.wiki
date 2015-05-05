@@ -40,6 +40,7 @@ Gets all of the information from a group's id. Requires that the logged in user 
     * error -- Explanation of why Accepted would be False
     * group
         * title
+        * is_admin -- True or False
         * events -- array
             * time
             * location_name
