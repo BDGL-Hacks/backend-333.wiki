@@ -50,6 +50,9 @@ Gets all of the information from a group's id. Requires that the logged in user 
             * last_name
             * username
             * id
+            * group_status
+                * status
+                * indicator
 
 ## /api/groups/ping/send/
 
