@@ -62,3 +62,14 @@ Delete the picture associated with a user.
 * Received Data
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
+
+## /api/users/ping/get
+
+Gets all pings associated with the user
+
+* POST Data
+    * None
+* Received Data
+    * accepted -- true or false
+    * error -- (accepted is false) a descriptive error message
+    * pings -- array
