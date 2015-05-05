@@ -2,7 +2,7 @@
 Allows a user to respond to an invite
 * POST data
     * obj_type -- either "event" or "group"
-    * obj_id -- the id of the event|group object
+    * obj_id -- the id of the event|group|ping object
     * accept -- if "True" or "true" then the invite is accepted. Anything else denies the invite (Providing "False" would be nice though)
 * Received Data
     * accepted -- True or False
