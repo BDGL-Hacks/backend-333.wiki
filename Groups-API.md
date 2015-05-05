@@ -38,6 +38,7 @@ Gets all of the information from a group's id. Requires that the logged in user 
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
+    * user_id -- the id of the user requesting the group
     * group
         * title
         * is_admin -- True or False
