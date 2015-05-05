@@ -64,13 +64,26 @@ Gets all of the information from a group's id. Requires that the logged in user 
                 * status
                 * indicator
 
+## /api/groups/ping/get/
+
+Return all the pings for a given group.
+
+* POST Data
+    * group -- The id of the desired group
+* Received Data
+    * accepted -- True/False
+    * error -- (accepted is false) a descriptive error message.
+    * pings -- array
+        * user -- standard set of user information (name, id, email, etc.)
+        * response -- True/False. How the user responded. Defaults to False.
+
 ## /api/groups/ping/send/
 
 Send ping to a user. Once the ping is sent, the user is send a push notification and the user's indicator is set to RED until the user has a positive response.
 
 * POST Data
     * user -- the id of the user that the ping should go to
-    * group -- the group that the user is a part of
+    * group -- the id of the group that the user is a part of
 * Received Data
     * accepted -- True/False
     * error -- (if accepted is false) a descriptive error message
