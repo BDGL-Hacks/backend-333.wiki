@@ -45,6 +45,14 @@ Gets all of the information from a group's id. Requires that the logged in user 
             * location_name
             * id
             * title
+        * created_by
+            * first_name
+            * last_name
+            * username
+            * id
+            * group_status
+                * status
+                * indicator
         * members -- array
             * first_name
             * last_name
