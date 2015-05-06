@@ -8,6 +8,7 @@ Creates a new event that is owned by the logged in user.
     * location_name -- String
     * invite_list -- Comma separated list of user ids
     * time -- time in YYYYMMddhhmm format
+    * description -- String
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
