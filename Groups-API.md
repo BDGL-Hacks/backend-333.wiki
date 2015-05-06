@@ -31,7 +31,30 @@ This will change the status for your user for a specific group. Note that a user
     * accepted -- true/false
     * error -- (if accepted is false) descriptive error message.
 
+## /api/groups/get/
+
+Get all relevant groups for a user. Takes one parameter, "type", which can be set to "attending", "invited", or "created". Note that the parameter may include multiple
+values for type. For example, "type=attending&type=created" is a valid
+request.
+
+Returns a JSON in the form [{"accepted": true, "invited": [<JSON with
+groups user is invited to>], "attending": [<JSON with groups the user is
+attending>], "created": [<JSON with groups the user created>]}]. Note that
+only the requested fields will be included in the JSON (e.g. if the request
+does not ask for events the user created, the events the user created will
+not be returned).
+
+* POST Data
+    * type -- The type of group you wish to receive
+* Received Data
+    * accepted -- True/False
+    * error -- (accepted is false) a descriptive error message
+    * attending -- list of groups user is attending
+    * invited -- list of groups the user is invited to
+    * created -- list of groups the user created
+
 ## /api/groups/getid/
+
 Gets all of the information from a group's id. Requires that the logged in user is attending the group.
 * POST Data
     * id
