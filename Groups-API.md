@@ -98,6 +98,7 @@ Return all the pings for a given group.
     * error -- (accepted is false) a descriptive error message.
     * pings -- array
         * user -- standard set of user information (name, id, email, etc.)
+        * group -- id of the group the ping belongs to
         * response -- True/False. How the user responded. Defaults to False.
 
 ## /api/groups/ping/send/
