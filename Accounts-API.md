@@ -30,14 +30,15 @@ Will search through all users and return one's who has a match in their first na
         * first_name
         * last_name
         * id
+        * picture -- the url for the user's photo
 
 ## /api/users/batch
-Will return up to 10 random (not really random) users
+Will the first 10 user_profiles in the database
 * POST Data -- None
 * Received Data
     * accepted -- True or False
     * error -- Explanation of why Accepted would be False
-    * results -- array
+    * results -- array of returned users
         * username
         * first_name
         * last_name
@@ -73,3 +74,11 @@ Gets all pings associated with the user
     * accepted -- true or false
     * error -- (accepted is false) a descriptive error message
     * pings -- array
+        * user -- a user_profile object
+            * username
+            * first_name
+            * last_name
+            * id
+            * picture -- the url of the user's photo
+        * group -- the group id of the ping
+        * response -- true or false, how the user responded to the ping
