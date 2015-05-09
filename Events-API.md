@@ -15,7 +15,7 @@ This is the json that is returned whenever an event is returned
     * last_name
     * id
 * invite_list -- an array of user_profiles that are invited to the event
-    * (same fields as admin
+    * same fields as admin
 * attending_list -- an array of user_profiles that are attending the event
     * same fields as admin
 
@@ -87,11 +87,11 @@ events the user is attending, and events the user has been invited to.
     * accepted -- True/False
     * error -- (accepted is false) Descriptive error message
     * invited -- (if type is set to "invited") list of events the user is invited to
-        * See the event object to see what is returned
+        * See the [event object](https://github.com/BDGL-Hacks/backend-333/wiki/Events-API#event-object)  to see what is returned
     * attending -- (if type is set to "attending") list of events the user is attending
-        * See the event object to see what is returned
+        * See the [event object](https://github.com/BDGL-Hacks/backend-333/wiki/Events-API#event-object)  to see what is returned
     * created -- (if type is set to "created") list of event the user created
-        * See the event object to see what is returned
+        * See the [event object](https://github.com/BDGL-Hacks/backend-333/wiki/Events-API#event-object) to see what is returned
 
 ## /api/events/getid/
 
@@ -107,7 +107,7 @@ exists.
         * id
         * title
     * event -- (if the requested event exists) 
-        * See the event object to see what is returned
+        * See the [event object](https://github.com/BDGL-Hacks/backend-333/wiki/Events-API#event-object) to see what is returned
 
 ## /api/events/getattending/
 
