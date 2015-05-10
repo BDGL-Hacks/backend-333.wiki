@@ -2,20 +2,20 @@
 This is the fields that are returned whenever a group object is returned in json
 
 * title
-        * is_admin -- True or False
-        * events -- array
-            * time
-            * location_name
-            * id
-            * title
-        * created_by
-            * first_name
-            * last_name
-            * username
-            * id
-            * group_status
-                * status
-                * indicator
+    * is_admin -- True or False
+    * events -- array
+        * time
+        * location_name
+        * id
+        * title
+    * created_by
+        * first_name
+        * last_name
+        * username
+        * id
+        * group_status
+            * status
+            * indicator
         * members -- array of user_profiles
             * first_name
             * last_name
