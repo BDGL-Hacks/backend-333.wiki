@@ -1,5 +1,6 @@
 ## group object
 This is the fields that are returned whenever a group object is returned in json
+
 * title
         * is_admin -- True or False
         * events -- array
